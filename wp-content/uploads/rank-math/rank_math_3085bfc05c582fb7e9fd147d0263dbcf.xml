@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="//trips-point-morocco.com/main-sitemap.xsl"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+	<sitemap>
+		<loc>https://trips-point-morocco.com/post-sitemap.xml</loc>
+		<lastmod>2026-09-08T17:55:05+00:00</lastmod>
+	</sitemap>
+	<sitemap>
+		<loc>https://trips-point-morocco.com/page-sitemap.xml</loc>
+		<lastmod>2026-12-05T14:25:14+00:00</lastmod>
+	</sitemap>
+	<sitemap>
+		<loc>https://trips-point-morocco.com/product-sitemap.xml</loc>
+		<lastmod>2026-09-06T16:53:49+00:00</lastmod>
+	</sitemap>
+	<sitemap>
+		<loc>https://trips-point-morocco.com/mde_tour-sitemap.xml</loc>
+		<lastmod>2026-12-05T14:17:29+00:00</lastmod>
+	</sitemap>
+	<sitemap>
+		<loc>https://trips-point-morocco.com/category-sitemap.xml</loc>
+		<lastmod>2026-09-08T17:55:05+00:00</lastmod>
+	</sitemap>
+</sitemapindex>

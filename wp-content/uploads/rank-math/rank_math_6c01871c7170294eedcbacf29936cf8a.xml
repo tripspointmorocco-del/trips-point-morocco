@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="//trips-point-morocco.com/main-sitemap.xsl"?>
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+	<url>
+		<loc>https://trips-point-morocco.com/travel-guide/</loc>
+		<lastmod>2026-12-05T14:25:14+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://trips-point-morocco.com/before-booking-morocco-day-trip/</loc>
+		<lastmod>2026-09-05T14:34:04+00:00</lastmod>
+	</url>
+</urlset>
